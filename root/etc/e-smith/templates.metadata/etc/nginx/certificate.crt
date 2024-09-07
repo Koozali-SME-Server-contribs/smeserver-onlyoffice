@@ -1,0 +1,4 @@
+TEMPLATE_PATH="/home/e-smith/ssl.pem"
+OUTPUT_FILENAME="/etc/nginx/certificate.crt"
+GID="nginx"
+PERMS=0640
