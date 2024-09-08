@@ -1,12 +1,12 @@
 Name: smeserver-onlyoffice
 Version: 0.0.5
-Release: 9%{?dist}
+Release: 10%{?dist}
 Summary: Onlyoffice document server for Koozali SME Server
 License: GPL
 Source0: %{name}-%{version}.tar.gz
 
 BuildArch: noarch
-BuildRequires: e-smith-devtools
+BuildRequires: smeserver-devtools
 Requires: smeserver-postgresql,smeserver-redis,smeserver-nginx
 Requires: postgresql
 Requires: onlyoffice-documentserver >= 7.3.0
@@ -38,6 +38,9 @@ rm -rf %{buildroot}
 
 
 %changelog
+* Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.0.5-10.sme
+- Fix e-smith references in smeserver-onlyoffice [SME: 12732]
+
 * Sat Sep 07 2024 cvs2git.sh aka Brian Read <brianr@koozali.org> 0.0.5-9.sme
 - Roll up patches and move to git repo [SME: 12338]
 
