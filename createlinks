@@ -18,6 +18,7 @@ event_templates($event, qw(
     /etc/rc.d/init.d/masq
     /etc/httpd/conf/httpd.conf
     /etc/nginx/certificate.crt
+    /etc/rsyslog.conf
 ));
 
 event_services($event, qw(
@@ -31,6 +32,7 @@ event_services($event, qw(
     ds-docservice restart
     ds-metrics  restart
     ds-converter restart
+    rsyslog
 ));
 
 #use esmith::Build::Backup qw(:all);

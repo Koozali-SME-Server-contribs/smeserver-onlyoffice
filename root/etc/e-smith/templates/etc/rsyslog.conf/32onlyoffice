@@ -1,0 +1,5 @@
+#onlyoffice
+:programname, isequal, "ds-metrics" stop
+:programname, isequal, "ds-docservice" stop
+:programname, isequal, "ds-converter" stop
+
