@@ -40,7 +40,7 @@ export PGPASSWORD=`/sbin/e-smith/config getprop onlyoffice dbpass || echo 'onlyo
 PGUSER=`/sbin/e-smith/config getprop onlyoffice dbuser || echo 'onlyoffice'`
 PGNAME=`/sbin/e-smith/config getprop onlyoffice dbname || echo 'onlyoffice'`
 CONNECTION_PARAMS="-hlocalhost -U$PGUSER -w"
-psql="/usr/pgsql-13/bin/psql"
+psql="/usr/pgsql-17/bin/psql"
 PSQL="$psql -q $CONNECTION_PARAMS"
 CREATEDB="createdb -q $CONNECTION_PARAMS"
 

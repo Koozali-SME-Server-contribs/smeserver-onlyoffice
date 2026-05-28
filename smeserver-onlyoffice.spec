@@ -1,6 +1,6 @@
 Name: smeserver-onlyoffice
 Version: 0.0.5
-Release: 10%{?dist}
+Release: 11%{?dist}
 Summary: Onlyoffice document server for Koozali SME Server
 License: GPL
 Source0: %{name}-%{version}.tar.gz
@@ -38,6 +38,9 @@ rm -rf %{buildroot}
 
 
 %changelog
+* Thu May 28 2026 Jean-Philippe Pialasse <jpp@koozali.org> 0.0.5-11.sme
+- fix onlyoffice not starting [SME: 13302]
+
 * Sun Sep 08 2024 fix-e-smith-pkg.sh by Trevor Batley <trevor@batley.id.au> 0.0.5-10.sme
 - Fix e-smith references in smeserver-onlyoffice [SME: 12732]
 
