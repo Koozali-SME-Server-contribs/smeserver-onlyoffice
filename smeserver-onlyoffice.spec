@@ -1,6 +1,6 @@
 Name: smeserver-onlyoffice
 Version: 0.0.5
-Release: 12%{?dist}
+Release: 13%{?dist}
 Summary: Onlyoffice document server for Koozali SME Server
 License: GPL
 Source0: %{name}-%{version}.tar.gz
@@ -38,6 +38,9 @@ rm -rf %{buildroot}
 
 
 %changelog
+* Tue Nov 03 2026 Jean-Philippe Pialasse <jpp@koozali.org> 0.0.5-13.sme
+- fix missing hsts_header  and ds_access
+
 * Thu May 28 2026 Jean-Philippe Pialasse <jpp@koozali.org> 0.0.5-12.sme
 - remove log noise from messages
 
