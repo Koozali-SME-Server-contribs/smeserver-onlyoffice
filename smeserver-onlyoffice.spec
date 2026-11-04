@@ -1,6 +1,6 @@
 Name: smeserver-onlyoffice
 Version: 0.0.5
-Release: 14%{?dist}
+Release: 16%{?dist}
 Summary: Onlyoffice document server for Koozali SME Server
 License: GPL
 Source0: %{name}-%{version}.tar.gz
@@ -38,9 +38,10 @@ rm -rf %{buildroot}
 
 
 %changelog
-* Wed Nov 04 2026 Jean-Philippe Pialasse <jpp@koozali.org> 0.0.5-14.sme
+* Wed Nov 04 2026 Jean-Philippe Pialasse <jpp@koozali.org> 0.0.5-16.sme
 - fix CSP and frame ancestor 
 - fix nginx vs nodjs port
+- fix createlinks
 
 * Tue Nov 03 2026 Jean-Philippe Pialasse <jpp@koozali.org> 0.0.5-13.sme
 - fix missing hsts_header  and ds_access

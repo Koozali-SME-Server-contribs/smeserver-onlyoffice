@@ -32,7 +32,7 @@ event_services($event, qw(
     ds-docservice restart
     ds-metrics  restart
     ds-converter restart
-    rsyslog
+    rsyslog restart
 ));
 
 #use esmith::Build::Backup qw(:all);
