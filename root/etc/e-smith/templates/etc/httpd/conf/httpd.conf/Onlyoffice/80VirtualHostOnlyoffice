@@ -51,13 +51,13 @@ _EOL
     ProxyPass /.well-known/acme-challenge !
 _EOL
 
-    my $OOport = 48000; 
+    my $OOport = 8083;#48000; 
     $OUT .= <<"_EOL";
     #ProxyPassMatch (.*)(\/websocket)\$ "ws://localhost:$OOport/\$1\$2"
     RewriteCond %\{HTTP:Upgrade\} websocket [NC]
     RewriteCond %\{HTTP:Connection\} upgrade [NC]
-    RewriteRule ^/?(.*) "ws://localhost:$OOport/\$1" [P,L]
-    ProxyPass / "http://localhost:$OOport/"
+    RewriteRule ^/?(.*) "ws://localhost:$OOport/\$1" [P,L,NE]
+    ProxyPass / "http://localhost:$OOport/" nocanon
     ProxyPassReverse / "http://localhost:$OOport/"
 _EOL
 

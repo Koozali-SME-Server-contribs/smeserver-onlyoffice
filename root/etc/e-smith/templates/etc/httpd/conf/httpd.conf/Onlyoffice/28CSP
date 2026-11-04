@@ -1,0 +1,14 @@
+{
+    use esmith::DomainsDB;
+    my $ddb = esmith::DomainsDB->open;
+    my @ncdom = map { $_->key } ( $ddb->get_all_by_prop(TemplatePath => "NextcloudVirtualHost") , $ddb->get_all_by_prop(SystemPrimaryDomain => "yes") ) ;
+    our $domains = join(' ', map { "https://$_" } @ncdom);
+    $OUT = "#allow onlyoffice in a nextcloud frame";
+}
+<IfModule mod_headers.c>
+    Header always unset X-Frame-Options
+    Header unset X-Frame-Options
+
+    Header always set Content-Security-Policy "frame-ancestors 'self'   {$domains};"
+    Header set Content-Security-Policy "frame-ancestors 'self'  {$domains};"
+</IfModule>
